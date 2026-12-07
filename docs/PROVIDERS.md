@@ -58,7 +58,7 @@ generador). `—` en MÉTODOS = provider de API key por env.
 
 <!-- BEGIN providers-catalogo (autogenerado por scripts/gen-providers-doc.ts; no editar a mano) -->
 
-**332 providers** en el catálogo vivo de [models.dev](https://models.dev) (los que tienen
+**335 providers** en el catálogo vivo de [models.dev](https://models.dev) (los que tienen
 `·` en MÉTODOS se ligan con `fleetproxy login`; el resto toma su API key por env,
 p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 `fleetproxy providers` o `GET /auth/providers`.
@@ -75,7 +75,6 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `agentrouter` | — |
 | `agnes` | — |
 | `ai-router` | — |
-| `ai21` | — |
 | `aiand` | — |
 | `aigrow` | — |
 | `aihubmix` | — |
@@ -94,6 +93,7 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `amazon-bedrock` | `external:aws-profile` |
 | `ambient` | — |
 | `amd` | — |
+| `amd-tokenlab` | — |
 | `anonrouter` | — |
 | `anthropic` | — |
 | `anyapi` | — |
@@ -120,7 +120,6 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `cheapest-token` | — |
 | `cheapllm` | — |
 | `chutes` | — |
-| `clarifai` | — |
 | `claude-agent` | `external:claude-login` |
 | `claudinio` | — |
 | `cline-pass` | — |
@@ -130,6 +129,7 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `cloudflare-workers-ai` | — |
 | `cohere` | — |
 | `commandcode` | — |
+| `concentrate` | — |
 | `confidential-ai` | — |
 | `coralbricks` | — |
 | `cortecs` | — |
@@ -198,7 +198,6 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `io-net` | — |
 | `isoquant` | — |
 | `iteracompute` | — |
-| `jad-ai` | — |
 | `jalapeno` | — |
 | `jiekou` | — |
 | `joingonka` | — |
@@ -206,6 +205,7 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `keln` | — |
 | `kenari` | — |
 | `kilo` | — |
+| `kimchi` | — |
 | `kimi-code-plan-cn` | — |
 | `kimi-code-plan-global` | — |
 | `kitani` | — |
@@ -219,7 +219,6 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `lithosai` | — |
 | `llmgateway` | — |
 | `llmgateway-providers` | — |
-| `llmtech` | — |
 | `llmtr` | — |
 | `lmstudio` | — |
 | `logits` | — |
@@ -290,6 +289,7 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `poe` | `oauth:browser` |
 | `poolside` | — |
 | `powerspring` | — |
+| `primalabs` | — |
 | `prime` | — |
 | `privatemode-ai` | — |
 | `proxystacks` | — |
@@ -331,6 +331,7 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `stepping-stone` | — |
 | `subconscious` | — |
 | `submodel` | — |
+| `subq` | — |
 | `superbot-gg` | — |
 | `synthetic` | — |
 | `synthorai` | — |
@@ -339,6 +340,7 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `teapot-router` | — |
 | `tencent-coding-plan` | — |
 | `tencent-token-plan` | — |
+| `tencent-token-plan-intl` | — |
 | `tencent-tokenhub` | — |
 | `tensorx` | — |
 | `tenstorrent` | — |
@@ -350,6 +352,7 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `toapis` | — |
 | `togetherai` | — |
 | `tokengo` | — |
+| `tokenharbor` | — |
 | `tokenify` | — |
 | `tokenlab` | — |
 | `tokenrouter` | — |
