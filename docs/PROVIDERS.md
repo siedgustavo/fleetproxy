@@ -58,7 +58,7 @@ generador). `—` en MÉTODOS = provider de API key por env.
 
 <!-- BEGIN providers-catalogo (autogenerado por scripts/gen-providers-doc.ts; no editar a mano) -->
 
-**335 providers** en el catálogo vivo de [models.dev](https://models.dev) (los que tienen
+**338 providers** en el catálogo vivo de [models.dev](https://models.dev) (los que tienen
 `·` en MÉTODOS se ligan con `fleetproxy login`; el resto toma su API key por env,
 p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 `fleetproxy providers` o `GET /auth/providers`.
@@ -167,6 +167,7 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `github-copilot` | `oauth:device` |
 | `gitlab` | `oauth:pkce` |
 | `gmicloud` | — |
+| `gnani` | — |
 | `google` | — |
 | `google-vertex` | `external:google-adc` |
 | `graphn` | — |
@@ -301,6 +302,7 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `refuseless` | — |
 | `regolo-ai` | — |
 | `requesty` | — |
+| `respan` | — |
 | `routing-run` | — |
 | `ruapi` | — |
 | `runcrate` | — |
@@ -312,6 +314,7 @@ p. ej. `GROQ_API_KEY`). Las conexiones activas del server que corre, en vivo:
 | `sandbase` | — |
 | `sap-ai-core` | — |
 | `sarvam` | — |
+| `saygm` | — |
 | `scaleway` | — |
 | `scnet-token-plan` | — |
 | `scx-ai` | — |
